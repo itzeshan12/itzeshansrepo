@@ -1,0 +1,31 @@
+name: Build APT Repo Index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "debs/*.deb"
+      - "Release"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dpkg-dev
+        run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 gzip
+      - name: Generate Packages indexes
+        run: |
+          dpkg-scanpackages -m debs /dev/null > Packages
+          bzip2 -fk Packages
+          gzip -fk Packages
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.bz2 Packages.gz
+          git diff --staged --quiet || (git commit -m "Update APT index" && git push)
