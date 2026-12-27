@@ -45,3 +45,19 @@ Description: iOS 7-9 style slide to unlock, camera grabber and grabber pills for
 Author: SlideBack
 Name: SlideBack
 
+Package: com.slideback.tweak
+Version: 1.14.0
+Architecture: iphoneos-arm64
+Maintainer: SlideBack
+Installed-Size: 260
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/com.slideback.tweak_1.14.0_iphoneos-arm64.deb
+Size: 76210
+MD5sum: dcdb97ad6a14ccb0e43ad0d6355639fa
+SHA1: 1714ac6207e13f8f98197e0e2b1c90a6f5d341f3
+SHA256: ebc8ad6860b53098c21a0344af763ef169ac71c42f3cbe52b750a010720248fa
+Section: Tweaks
+Description: iOS 7-9 style slide to unlock, camera grabber and grabber pills for iOS 15.
+Author: SlideBack
+Name: SlideBack
+
