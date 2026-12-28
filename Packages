@@ -216,3 +216,19 @@ Description: Classic status bar styling for iOS 15.
 Author: StatusBar7
 Name: StatusBar7
 
+Package: com.statusbar7.tweak
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: StatusBar7
+Installed-Size: 108
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/StatusBar7_1.0.0_rootless.deb
+Size: 12300
+MD5sum: c0c237f5905f4e3d70747a8b2e4887e6
+SHA1: fa8cf831ddf1cee2ed123ae096ae41264ab525b8
+SHA256: c993726c72b9e2f10bd1e86d45f503341d77a3661e7a590061dd2251bbd7f94e
+Section: Tweaks
+Description: iOS 7 status bar for iOS 15.8.x: signal dots, Helvetica Neue, boxy battery, classic icons, Bluetooth, fades and slides.
+Author: StatusBar7
+Name: StatusBar7
+
