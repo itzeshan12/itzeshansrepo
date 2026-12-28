@@ -216,3 +216,19 @@ Description: iOS 7 status bar for iOS 15.8.x: signal dots, Helvetica Neue, boxy 
 Author: StatusBar7
 Name: StatusBar7
 
+Package: com.statusbar7.tweak
+Version: 1.0.1~test1
+Architecture: iphoneos-arm64
+Maintainer: StatusBar7
+Installed-Size: 92
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/StatusBar7_1.0.1_test_looks_only.deb
+Size: 8600
+MD5sum: d50ad913411cf79a9a37f0482cf170d4
+SHA1: a38dcbdcb889f2dc0da4c8a7f78d0af8d394328e
+SHA256: 54e606336c99e7a438a7bcc0c8656e7511faa0e7210533cc901151781d922f1b
+Section: Tweaks
+Description: iOS 7 status bar for iOS 15.8.x: signal dots, Helvetica Neue, boxy battery, classic icons, Bluetooth, fades and slides.
+Author: StatusBar7
+Name: StatusBar7
+
