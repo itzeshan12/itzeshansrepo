@@ -200,22 +200,6 @@ Description: iOS 7-9 style slide to unlock, camera grabber and grabber pills for
 Author: SlideBack
 Name: SlideBack
 
-Package: com.statusbar7
-Version: 1.0.0-3+debug
-Architecture: iphoneos-arm64
-Maintainer: StatusBar7
-Installed-Size: 88
-Depends: mobilesubstrate
-Filename: debs/com.statusbar7_1.0.0-3+debug_iphoneos-arm64.deb
-Size: 3012
-MD5sum: 42dca805e54182ec090a443b415431bd
-SHA1: f646dd2e57af4b22cb34fdd932356221ce3d580c
-SHA256: f297eee63d69a5c8bc48efe54b071ee6d86ef65ee888b01bc62e8d2d6daac9b9
-Section: Tweaks
-Description: Classic status bar styling for iOS 15.
-Author: StatusBar7
-Name: StatusBar7
-
 Package: com.statusbar7.tweak
 Version: 1.0.0
 Architecture: iphoneos-arm64
