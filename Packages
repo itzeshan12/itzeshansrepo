@@ -12,6 +12,20 @@ Section: Tweaks
 Description: iOS 7.1 style Phone app and call screen
 Name: Phone7
 
+Package: com.phone7.tweak
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: Phone7
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/Phone7_1.1.0_iphoneos-arm64.deb
+Size: 38236
+MD5sum: ddd489b4a98358d8552e503b158d9860
+SHA1: 8acc60ba0fd20810cd37a4cd8665d23715d034a1
+SHA256: 91947f3a3d1f3b1394f04068f50b0704b1e199abee3d44e8b2a07f276295ca78
+Section: Tweaks
+Description: iOS 7.1 style Phone app and call screen
+Name: Phone7
+
 Package: com.slideback.tweak
 Version: 1.10.0
 Architecture: iphoneos-arm64
