@@ -328,3 +328,19 @@ Description: iOS 7 style Siri for iOS 15.8.x
 Author: you
 Name: Siri7
 
+Package: com.yourname.siri7
+Version: 0.3.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: you
+Installed-Size: 264
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/Siri7_0.3.0.deb
+Size: 72766
+MD5sum: 38943c766a22cb0afc66a031753ccd55
+SHA1: cad043882740ba14ad2121062ea976ea86cda53e
+SHA256: d560257caccdd4045972f10e1c530ab9baabb9da7fc73fe020388986a9d131ad
+Section: Tweaks
+Description: iOS 7 style Siri for iOS 15.8.x
+Author: you
+Name: Siri7
+
