@@ -280,3 +280,19 @@ Description: iOS 7 status bar for iOS 15.8.x: signal dots, Helvetica Neue, boxy 
 Author: StatusBar7
 Name: StatusBar7
 
+Package: com.yourname.siri7
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Maintainer: you
+Installed-Size: 128
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/Siri7_0.1.0.deb
+Size: 21066
+MD5sum: 6f49e7254211fdd142c962fc16151083
+SHA1: 9d4f6446f5a880022cc4da433214462f3753f9e5
+SHA256: fbbb09706d275b7ecf0de561f1174f77f27dee73f61d853d911f7d6cce27b580
+Section: Tweaks
+Description: iOS 7 style Siri for iOS 15.8.x
+Author: you
+Name: Siri7
+
