@@ -4,27 +4,27 @@ Architecture: iphoneos-arm64
 Maintainer: Parallax7
 Installed-Size: 164
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/com.parallax7.tweak_1.1.0_iphoneos-arm64.deb
-Size: 10526
-MD5sum: efa8b6fc6d9c150fcfdd9e1c8e40141b
-SHA1: dd9796003bf6540f8caad3189c488dbdac5ad32b
-SHA256: 1264ff8a1bbce446b10a0656d71fa879bf5ff492865bfd9c6258c20d3a3dd1b2
+Filename: debs/com.parallax7.tweak_1.0.0_iphoneos-arm64.deb
+Size: 10404
+MD5sum: 358fd5212e87075e35f482a7fcfee028
+SHA1: 9a1119f52e96a5ab1d4468fca33dd83ee63efc10
+SHA256: 7d0710a6738f808643c383883fe5fa48e7e547dbd1f7187b4ddfa7a04af30123
 Section: Tweaks
 Description: Layered iOS 7 style parallax for iOS 15.8.x. Works with SlideBack.
 Author: Parallax7
 Name: Parallax7
 
 Package: com.parallax7.tweak
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: Parallax7
 Installed-Size: 164
 Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
-Filename: debs/com.parallax7.tweak_1.0.0_iphoneos-arm64.deb
-Size: 10404
-MD5sum: 358fd5212e87075e35f482a7fcfee028
-SHA1: 9a1119f52e96a5ab1d4468fca33dd83ee63efc10
-SHA256: 7d0710a6738f808643c383883fe5fa48e7e547dbd1f7187b4ddfa7a04af30123
+Filename: debs/com.parallax7.tweak_1.1.0_iphoneos-arm64.deb
+Size: 10522
+MD5sum: 57349227574c72a395a0bf6d31c6be29
+SHA1: cb9f8771b7e68d88a531eb9387f056547a8dacc2
+SHA256: 521c9e7f96bee17176927e544f8866fcded0cf758e02b04ad50a837f1bb5f4fe
 Section: Tweaks
 Description: Layered iOS 7 style parallax for iOS 15.8.x. Works with SlideBack.
 Author: Parallax7
