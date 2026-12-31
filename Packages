@@ -62,6 +62,22 @@ Description: Layered iOS 7 style parallax for iOS 15.8.x. Works with SlideBack.
 Author: Parallax7
 Name: Parallax7
 
+Package: com.parallax7.tweak
+Version: 1.4.2
+Architecture: iphoneos-arm64
+Maintainer: Parallax7
+Installed-Size: 164
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 16.0)
+Filename: debs/com.parallax7.tweak_1.4.2_iphoneos-arm64.deb
+Size: 10190
+MD5sum: 0f0c0737b3279553283ed4bef7922d6f
+SHA1: 537b26a9027d1cf4468bd0693d73c9e27ba01589
+SHA256: 9682a507cfb39379f2651b9aa77ed63dee2a37eaaa195b1a913196e3fd73fcc9
+Section: Tweaks
+Description: Layered iOS 7 style parallax for iOS 15.8.x. Works with SlideBack.
+Author: Parallax7
+Name: Parallax7
+
 Package: com.phone7.tweak
 Version: 1.0.0
 Architecture: iphoneos-arm64
